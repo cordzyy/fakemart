@@ -1,0 +1,147 @@
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 00:34:32 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:41:07 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:44:06 UTC] PHP Warning:  Undefined array key "content" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\template-library\sources\base.php on line 471
+[05-Jan-2026 06:54:31 UTC] PHP Warning:  Undefined array key "mega-menu" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\modules\ai\connect\ai.php on line 794
+[05-Jan-2026 06:54:31 UTC] PHP Warning:  Undefined array key "mega-menu" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\modules\ai\connect\ai.php on line 794
+[05-Jan-2026 06:54:43 UTC] PHP Warning:  Undefined array key "mega-menu" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\modules\ai\connect\ai.php on line 794
+[07-Jan-2026 03:22:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_fake_store_data() in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\code-snippets\php\snippet-ops.php(663) : eval()'d code:3
+Stack trace:
+#0 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(434): build_product_carousel(Array, '', 'store_carousel')
+#1 [internal function]: do_shortcode_tag(Array)
+#2 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(store_...', 'do_shortcode_ta...', '[store_carousel...')
+#3 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\widgets\shortcode.php(141): do_shortcode('[store_carousel...')
+#4 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\controls-stack.php(2374): Elementor\Widget_Shortcode->render()
+#5 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\widget-base.php(636): Elementor\Controls_Stack->render_by_mode()
+#6 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\widget-base.php(774): Elementor\Widget_Base->render_content()
+#7 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\element-base.php(494): Elementor\Widget_Base->print_content()
+#8 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\modules\element-cache\module.php(71): Elementor\Element_Base->print_element()
+#9 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(434): Elementor\Modules\ElementCache\Module->{closure:Elementor\Modules\ElementCache\Module::register_shortcode():51}(Array, '', 'elementor-eleme...')
+#10 [internal function]: do_shortcode_tag(Array)
+#11 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(elemen...', 'do_shortcode_ta...', '<div class="ele...')
+#12 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\base\document.php(1870): do_shortcode('<div class="ele...')
+#13 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\base\document.php(1203): Elementor\Core\Base\Document->print_elements(Array)
+#14 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\frontend.php(1193): Elementor\Core\Base\Document->print_elements_with_wrapper(Array)
+#15 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\frontend.php(1088): Elementor\Frontend->get_builder_content(71)
+#16 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Elementor\Frontend->apply_builder_in_content('[store_carousel...')
+#17 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('[store_carousel...', Array)
+#18 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\post-template.php(256): apply_filters('the_content', '[store_carousel...')
+#19 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\template-parts\single\content-header.php(37): the_content()
+#20 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(816): require('C:\\Users\\Victus...')
+#21 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(749): load_template('C:\\Users\\Victus...', false, Array)
+#22 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#23 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\template-parts.php(370): get_template_part('template-parts/...')
+#24 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): astra_entry_content_single_page_template('')
+#25 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#26 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#27 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\core\theme-hooks.php(450): do_action('astra_entry_con...')
+#28 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\template-parts\content-page.php(28): astra_entry_content_single_page()
+#29 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(816): require('C:\\Users\\Victus...')
+#30 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(749): load_template('C:\\Users\\Victus...', false, Array)
+#31 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#32 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(109): get_template_part('template-parts/...', 'page')
+#33 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Astra_Loop->template_parts_page('')
+#34 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#35 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#36 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(197): do_action('astra_page_temp...')
+#37 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(174): Astra_Loop->loop_markup(true)
+#38 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Astra_Loop->loop_markup_page('')
+#39 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#40 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#41 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\core\theme-hooks.php(265): do_action('astra_content_p...')
+#42 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\page.php(32): astra_content_page_loop()
+#43 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\Victus...')
+#44 C:\Users\Victus\Local Sites\localtest\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Victus...')
+#45 C:\Users\Victus\Local Sites\localtest\app\public\index.php(17): require('C:\\Users\\Victus...')
+#46 {main}
+  thrown in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\code-snippets\php\snippet-ops.php(663) : eval()'d code on line 3
+[07-Jan-2026 03:22:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_fake_store_data() in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\code-snippets\php\snippet-ops.php(663) : eval()'d code:3
+Stack trace:
+#0 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(434): build_product_carousel(Array, '', 'store_carousel')
+#1 [internal function]: do_shortcode_tag(Array)
+#2 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(store_...', 'do_shortcode_ta...', '[store_carousel...')
+#3 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\widgets\shortcode.php(141): do_shortcode('[store_carousel...')
+#4 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\controls-stack.php(2374): Elementor\Widget_Shortcode->render()
+#5 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\widget-base.php(636): Elementor\Controls_Stack->render_by_mode()
+#6 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\widget-base.php(774): Elementor\Widget_Base->render_content()
+#7 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\base\element-base.php(494): Elementor\Widget_Base->print_content()
+#8 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\modules\element-cache\module.php(71): Elementor\Element_Base->print_element()
+#9 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(434): Elementor\Modules\ElementCache\Module->{closure:Elementor\Modules\ElementCache\Module::register_shortcode():51}(Array, '', 'elementor-eleme...')
+#10 [internal function]: do_shortcode_tag(Array)
+#11 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(elemen...', 'do_shortcode_ta...', '<div class="ele...')
+#12 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\base\document.php(1870): do_shortcode('<div class="ele...')
+#13 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\base\document.php(1203): Elementor\Core\Base\Document->print_elements(Array)
+#14 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\frontend.php(1193): Elementor\Core\Base\Document->print_elements_with_wrapper(Array)
+#15 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\includes\frontend.php(1088): Elementor\Frontend->get_builder_content(71)
+#16 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Elementor\Frontend->apply_builder_in_content('[store_carousel...')
+#17 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('[store_carousel...', Array)
+#18 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\post-template.php(256): apply_filters('the_content', '[store_carousel...')
+#19 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\template-parts\single\content-header.php(37): the_content()
+#20 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(816): require('C:\\Users\\Victus...')
+#21 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(749): load_template('C:\\Users\\Victus...', false, Array)
+#22 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#23 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\template-parts.php(370): get_template_part('template-parts/...')
+#24 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): astra_entry_content_single_page_template('')
+#25 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#26 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#27 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\core\theme-hooks.php(450): do_action('astra_entry_con...')
+#28 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\template-parts\content-page.php(28): astra_entry_content_single_page()
+#29 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(816): require('C:\\Users\\Victus...')
+#30 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template.php(749): load_template('C:\\Users\\Victus...', false, Array)
+#31 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#32 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(109): get_template_part('template-parts/...', 'page')
+#33 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Astra_Loop->template_parts_page('')
+#34 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#35 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#36 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(197): do_action('astra_page_temp...')
+#37 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\class-astra-loop.php(174): Astra_Loop->loop_markup(true)
+#38 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(341): Astra_Loop->loop_markup_page('')
+#39 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#40 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#41 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\inc\core\theme-hooks.php(265): do_action('astra_content_p...')
+#42 C:\Users\Victus\Local Sites\localtest\app\public\wp-content\themes\astra\page.php(32): astra_content_page_loop()
+#43 C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\Victus...')
+#44 C:\Users\Victus\Local Sites\localtest\app\public\wp-blog-header.php(19): require_once('C:\\Users\\Victus...')
+#45 C:\Users\Victus\Local Sites\localtest\app\public\index.php(17): require('C:\\Users\\Victus...')
+#46 {main}
+  thrown in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\code-snippets\php\snippet-ops.php(663) : eval()'d code on line 3
+[15-Jan-2026 02:35:41 UTC] PHP Warning:  PHP Request Startup: Input variables exceeded 4000. To increase the limit change max_input_vars in php.ini. in Unknown on line 0
+[15-Jan-2026 02:35:48 UTC] PHP Warning:  Undefined array key "column" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\logger\items\js.php on line 16
+[15-Jan-2026 02:35:48 UTC] PHP Warning:  Undefined array key "url" in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\elementor\core\logger\items\js.php on line 17
+[15-Jan-2026 08:12:42 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100005 milliseconds with 0 bytes received
+[15-Jan-2026 08:15:07 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100008 milliseconds with 0 bytes received
+[15-Jan-2026 08:19:33 UTC] [Image Optimizer]: error in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: Token Auth Guard Request Failed!: Invalid Token
+[16-Jan-2026 07:37:35 UTC] WordPress database error Duplicate key name 'claim_id_status_priority_scheduled_date_gmt' for query ALTER TABLE wp_actionscheduler_actions ADD KEY `claim_id_status_priority_scheduled_date_gmt` (`claim_id`,`status`,`priority`,`scheduled_date_gmt`) made by require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_DBStore->init, ActionScheduler_Abstract_Schema->register_tables, ActionScheduler_Abstract_Schema->update_table, dbDelta
+[16-Jan-2026 07:37:35 UTC] WordPress database error Duplicate key name 'status_last_attempt_gmt' for query ALTER TABLE wp_actionscheduler_actions ADD KEY `status_last_attempt_gmt` (`status`,`last_attempt_gmt`) made by require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_DBStore->init, ActionScheduler_Abstract_Schema->register_tables, ActionScheduler_Abstract_Schema->update_table, dbDelta
+[16-Jan-2026 07:37:36 UTC] WordPress database error Duplicate key name 'status_claim_id' for query ALTER TABLE wp_actionscheduler_actions ADD KEY `status_claim_id` (`status`,`claim_id`) made by require_once('wp-admin/admin.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, ActionScheduler_DBStore->init, ActionScheduler_Abstract_Schema->register_tables, ActionScheduler_Abstract_Schema->update_table, dbDelta
+[16-Jan-2026 07:39:20 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100009 milliseconds with 0 bytes received
+[19-Jan-2026 13:35:43 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: There is no entity with id '297'
+[19-Jan-2026 13:39:13 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: Optimized image failed
+[19-Jan-2026 13:44:11 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100001 milliseconds with 0 bytes received
+[19-Jan-2026 14:04:59 UTC] [Image Optimizer]: error in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: Token Auth Guard Request Failed!: Invalid Token
+[19-Jan-2026 14:05:00 UTC] [Image Optimizer]: error in ImageOptimization\Modules\ConnectManager\Components\Connect->get_connect_status(): Status check error. Reason: Token Auth Guard Request Failed!: Invalid Token
+[19-Jan-2026 14:46:07 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100005 milliseconds with 0 bytes received
+[19-Jan-2026 14:47:57 UTC] [Image Optimizer]: error in ImageOptimization\Modules\Optimization\Components\Upload_Optimization->optimize_image_on_upload(): Optimization error. Reason: cURL error 28: Operation timed out after 100006 milliseconds with 0 bytes received
+[19-Jan-2026 15:00:03 UTC] PHP Fatal error:  Maximum execution time of 180 seconds exceeded in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\wpvivid-backuprestore\includes\new_backup\class-wpvivid-zip.php on line 53
+[19-Jan-2026 15:00:05 UTC] PHP Fatal error:  Maximum execution time of 180 seconds exceeded in C:\Users\Victus\Local Sites\localtest\app\public\wp-includes\Requests\src\Transport\Curl.php on line 204
+[19-Jan-2026 15:02:14 UTC] PHP Warning:  filesize(): stat failed for C:/Users/Victus/Local Sites/localtest/app/public/wp-content/wpvividbackups/localtest.local_wpvivid-3aa7882848e36_2026-01-19-14-55_backup_themes.zip in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\wpvivid-backuprestore\includes\new_backup\class-wpvivid-backup-task_2.php on line 690
+[19-Jan-2026 15:02:14 UTC] PHP Warning:  ZipArchive::addFile(): No such file or directory in C:\Users\Victus\Local Sites\localtest\app\public\wp-content\plugins\wpvivid-backuprestore\includes\new_backup\class-wpvivid-zip.php on line 91
